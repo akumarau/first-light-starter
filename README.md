@@ -6,6 +6,8 @@ First light is the first image a new telescope takes. This is the same idea: a f
 
 You can read everything here in your browser. There is nothing to install.
 
+Background article: [How Do I Get Started With AI?](https://www.linkedin.com/pulse/how-do-i-get-started-ai-anupam-kumar-yxpne/)
+
 ## Start in 15 minutes
 
 1. Read the [safety checklist](safety-checklist.md). It is one page.
