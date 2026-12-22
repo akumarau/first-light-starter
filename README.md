@@ -49,6 +49,10 @@ That explains two things:
 
 Found an error, or want a page for your role? Open an issue on this repo. Please leave out personal, customer and employer information.
 
+## Licence
+
+You can share and adapt this guide, including at work, under the [Creative Commons Attribution 4.0 licence](LICENSE). Please credit Anupam Kumar, link to this repo and the licence, and say if you made changes.
+
 ---
 
 By [Anupam Kumar](https://www.linkedin.com/in/akumarau), who also runs [Asterward](https://asterward.com.au), an independent practice for enterprise AI and decision systems. Views here are my own, not my employer's.
